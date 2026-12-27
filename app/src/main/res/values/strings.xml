@@ -1,0 +1,119 @@
+<resources>
+    <string name="app_name">Alunan</string>
+    <string name="tagline">Musik lokal &amp; streaming, selaras suasana</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Beranda</string>
+    <string name="nav_library">Pustaka</string>
+    <string name="nav_equalizer">Equalizer</string>
+    <string name="nav_themes">Tema</string>
+
+    <!-- Home -->
+    <string name="greeting_morning">Selamat pagi</string>
+    <string name="greeting_afternoon">Selamat siang</string>
+    <string name="greeting_evening">Selamat sore</string>
+    <string name="greeting_night">Selamat malam</string>
+    <string name="hero_badge">KURASI ALUNAN</string>
+    <string name="hero_title">Suara Jernih, Tanpa Batas</string>
+    <string name="hero_subtitle">Streaming langsung atau simpan untuk didengarkan secara offline dengan lirik real-time.</string>
+    <string name="hero_action_play">Putar Pilihan</string>
+    <string name="search_placeholder">Cari lagu atau artis streaming...</string>
+    <string name="search_results_title">Hasil Pencarian Streaming</string>
+    <string name="search_empty">Tidak ada hasil untuk pencarian ini.</string>
+    <string name="search_error">Gagal terhubung ke katalog streaming. Periksa koneksi internet Anda.</string>
+    <string name="section_featured_streaming">Streaming Pilihan</string>
+    <string name="section_local_quick">Lagu Lokal</string>
+    <string name="section_offline_ready">Tersedia Offline</string>
+    <string name="see_all">Lihat Semua</string>
+
+    <!-- Library -->
+    <string name="library_title">Pustaka Musik</string>
+    <string name="library_subtitle">Kelola lagu lokal, favorit, dan penyimpanan offline.</string>
+    <string name="filter_all">Semua</string>
+    <string name="filter_local">Lokal</string>
+    <string name="filter_streaming">Streaming</string>
+    <string name="filter_offline">Offline</string>
+    <string name="filter_favorites">Favorit</string>
+    <string name="import_local_button">Tambah Lagu Lokal</string>
+    <string name="offline_storage_label">Penyimpanan Offline</string>
+    <string name="offline_storage_empty">Belum ada lagu streaming yang diunduh.</string>
+    <string name="empty_local_title">Belum ada lagu lokal</string>
+    <string name="empty_local_desc">Ketuk tombol \"Tambah Lagu Lokal\" untuk mengimpor file MP3, M4A, WAV, atau FLAC dari perangkat Anda.</string>
+    <string name="empty_offline_title">Belum ada lagu offline</string>
+    <string name="empty_offline_desc">Unduh lagu streaming agar tetap dapat diputar kapan saja tanpa koneksi internet.</string>
+    <string name="empty_favorites_title">Belum ada lagu favorit</string>
+    <string name="empty_favorites_desc">Ketuk ikon hati pada pemutar untuk menyimpan lagu kesukaan Anda.</string>
+    <string name="delete_offline_confirm">Hapus file offline</string>
+
+    <!-- Badges -->
+    <string name="badge_local">Lokal</string>
+    <string name="badge_streaming">Streaming</string>
+    <string name="badge_offline">Offline</string>
+    <string name="badge_downloading">Mengunduh %1$d%%</string>
+
+    <!-- Player & Lyrics -->
+    <string name="now_playing">Sedang Diputar</string>
+    <string name="tab_artwork">Pemutar</string>
+    <string name="tab_lyrics">Lirik</string>
+    <string name="lyrics_synced_label">Lirik Tersinkronisasi</string>
+    <string name="lyrics_empty_title">Lirik belum tersedia</string>
+    <string name="lyrics_empty_desc">Cari lirik otomatis secara online atau tempel format LRC secara manual.</string>
+    <string name="lyrics_fetch_button">Cari Lirik</string>
+    <string name="lyrics_edit_button">Edit / Tempel LRC</string>
+    <string name="lyrics_import_button">Impor .lrc</string>
+    <string name="lyrics_save">Simpan Lirik</string>
+    <string name="lyrics_cancel">Batal</string>
+    <string name="lyrics_loading">Mencari lirik tersinkronisasi...</string>
+    <string name="lyrics_not_found">Lirik tersinkronisasi tidak ditemukan untuk lagu ini.</string>
+    <string name="lyrics_hint_tap">Ketuk baris lirik untuk melompat ke bagian lagu tersebut</string>
+    <string name="playback_error">Tidak dapat memutar audio. Periksa file atau koneksi jaringan.</string>
+    <string name="download_offline">Simpan Offline</string>
+    <string name="downloaded_offline">Tersimpan Offline</string>
+    <string name="download_success">Lagu berhasil disimpan untuk pemutaran offline</string>
+    <string name="download_failed">Gagal mengunduh lagu streaming</string>
+    <string name="download_removed">File offline dihapus</string>
+    <string name="remove_track">Hapus dari daftar</string>
+    <string name="queue_title">Antrean Putar</string>
+
+    <!-- Equalizer -->
+    <string name="eq_title">Equalizer Audio</string>
+    <string name="eq_subtitle">Sesuaikan karakter frekuensi sesuai selera Anda.</string>
+    <string name="eq_master_on">Equalizer Aktif</string>
+    <string name="eq_master_off">Equalizer Nonaktif</string>
+    <string name="eq_presets_label">Preset Suara</string>
+    <string name="eq_bass_boost">Bass Boost</string>
+    <string name="eq_virtualizer">Virtualizer 3D</string>
+    <string name="eq_reset">Reset Datar</string>
+    <string name="eq_hw_active">DSP Perangkat Aktif</string>
+    <string name="eq_hw_standby">Mode Visual (Menunggu Sesi Audio)</string>
+
+    <!-- Themes -->
+    <string name="themes_title">Tema &amp; Tampilan</string>
+    <string name="themes_subtitle">Pilih palet warna yang memanjakan mata saat mendengarkan musik.</string>
+    <string name="themes_active">Aktif</string>
+    <string name="themes_apply">Gunakan</string>
+    <string name="themes_preview_label">Pratinjau Warna</string>
+    <string name="themes_preview_title">Senja di Pesisir</string>
+    <string name="themes_preview_artist">Alunan Akustik • Tersimpan Offline</string>
+    <string name="themes_lyrics_scale">Ukuran Lirik</string>
+    <string name="themes_lyrics_normal">Normal</string>
+    <string name="themes_lyrics_large">Besar</string>
+    <string name="themes_lyrics_xl">Ekstra</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_play">Putar</string>
+    <string name="cd_pause">Jeda</string>
+    <string name="cd_previous">Lagu sebelumnya</string>
+    <string name="cd_next">Lagu berikutnya</string>
+    <string name="cd_shuffle">Acak lagu</string>
+    <string name="cd_repeat">Ulangi lagu</string>
+    <string name="cd_favorite">Tandai favorit</string>
+    <string name="cd_download">Unduh untuk offline</string>
+    <string name="cd_close">Tutup</string>
+    <string name="cd_search">Cari</string>
+    <string name="cd_clear_search">Hapus pencarian</string>
+    <string name="cd_album_art">Sampul album</string>
+    <string name="cd_queue">Daftar antrean</string>
+    <string name="cd_equalizer">Buka equalizer</string>
+    <string name="cd_import">Impor lagu lokal</string>
+</resources>

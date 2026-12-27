@@ -1,0 +1,6 @@
+{
+  "name": "Alunan",
+  "description": "Pemutar musik lokal dan streaming dengan lirik real-time, equalizer audio, ganti tema, dan penyimpanan offline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
